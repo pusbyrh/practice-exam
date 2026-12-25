@@ -1,0 +1,5 @@
+# My Profile
+
+- GitHub Username: pusbyrh
+- Email: homdsiriphyung@gmail.com
+- Project: ใบงานการส่งงานขึ้น GitHub และการดึงโค้ดจาก GitHub ลงเครื่อง
